@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>เลือกบทบาท</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .login-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .login-box {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    
+    .login-box h1 {
+      margin-bottom: 40px;
+      color: #333;
+    }
+    
+    .role-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    
+    .role-btn {
+      padding: 20px 40px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      min-width: 150px;
+    }
+    
+    .user-btn {
+      background-color: #667eea;
+      color: white;
+    }
+    
+    .user-btn:hover {
+      background-color: #5568d3;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+    
+    .admin-btn {
+      background-color: #764ba2;
+      color: white;
+    }
+    
+    .admin-btn:hover {
+      background-color: #63408b;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-box">
+    <h1>🔐 เลือกบทบาท</h1>
+    <p style="margin-bottom: 30px; color: #666;">โปรดเลือกว่าคุณต้องการเข้าระบบเป็นผู้ใช้หรือผู้ดูแลระบบ</p>
+    <div class="role-buttons">
+      <button class="role-btn user-btn" onclick="goToRole('user')">👤 ผู้ใช้</button>
+      <button class="role-btn admin-btn" onclick="goToRole('admin')">🔧 ผู้ดูแลระบบ</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function goToRole(role) {
+    if (role === 'user') {
+      window.location.href = 'index.html';
+    } else if (role === 'admin') {
+      window.location.href = 'admin.html';
+    }
+  }
+</script>
+
+</body>
+</html>

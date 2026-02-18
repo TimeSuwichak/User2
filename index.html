@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>User File System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📁 My Files</h1>
+
+<!-- My Files -->
+<div class="card">
+  <h2>ไฟล์ของฉัน</h2>
+  <p class="note">สามารถดูและเข้าถึงไฟล์ของตนเองเท่านั้น</p>
+  <ul id="fileList"></ul>
+  <button id="downloadBtn" onclick="downloadFile()">ดาวน์โหลด</button>
+</div>
+
+<!-- File Upload -->
+<div class="card">
+  <h2>อัพโหลดไฟล์</h2>
+  <input type="file" id="fileInput">
+  <p class="note">รองรับไฟล์ไม่เกิน 5MB</p>
+  <br>
+  <button id="uploadBtn" onclick="uploadFile()">อัพโหลด</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
